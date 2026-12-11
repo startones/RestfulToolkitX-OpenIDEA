@@ -1,0 +1,9 @@
+{
+  "properties": {
+    "baseUrl": {
+      "type": "string",
+      "title": "Base URL for copied requests",
+      "default": "http://localhost:8080"
+    }
+  }
+}

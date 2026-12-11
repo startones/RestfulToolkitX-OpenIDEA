@@ -1,0 +1,174 @@
+id = "restfultoolkitx.openidea"
+name = "RestfulToolkitX for OpenIDEA"
+version = "0.1.1"
+description = "Browse Java and Kotlin REST routes, generate HTTP requests and sample JSON."
+license = "Apache-2.0"
+categories = ["tools", "frameworks"]
+engines.openidea = "^1.22"
+wasm = "dist/plugin.wasm"
+
+[capabilities]
+required = ["project.read", "editor.read", "editor.write", "clipboard", "events"]
+
+[[contributes.endpoints]]
+files = ["**/*.java", "**/*.kt"]
+
+[[contributes.views]]
+id = "routes"
+title = "REST Services"
+location = "right"
+
+[contributes.settings]
+schema = "settings.json"
+
+[[contributes.commands]]
+id = "find-route"
+title = "Find REST Route"
+category = "RestfulToolkitX"
+
+[[contributes.commands]]
+id = "show-routes"
+title = "Show REST Services"
+category = "RestfulToolkitX"
+
+[[contributes.commands]]
+id = "copy-url"
+title = "Copy Full REST URL"
+category = "RestfulToolkitX"
+
+[[contributes.commands]]
+id = "copy-path"
+title = "Copy Relative REST URL"
+category = "RestfulToolkitX"
+
+[[contributes.commands]]
+id = "copy-query"
+title = "Copy REST Query Parameters"
+category = "RestfulToolkitX"
+
+[[contributes.commands]]
+id = "copy-query-fields"
+title = "Copy REST Query Parameters as Key-Value Lines"
+category = "RestfulToolkitX"
+
+[[contributes.commands]]
+id = "copy-body"
+title = "Copy REST Request Body as JSON"
+category = "RestfulToolkitX"
+
+[[contributes.commands]]
+id = "copy-request"
+title = "Copy HTTP Client Request"
+category = "RestfulToolkitX"
+
+[[contributes.commands]]
+id = "class-to-json"
+title = "Copy Class as Example JSON"
+category = "RestfulToolkitX"
+when = "editorLang == java || editorLang == kotlin"
+
+[[contributes.commands]]
+id = "class-to-compact-json"
+title = "Copy Class as Compact Example JSON"
+category = "RestfulToolkitX"
+when = "editorLang == java || editorLang == kotlin"
+
+[[contributes.commands]]
+id = "format-json"
+title = "Format JSON Selection or File"
+category = "RestfulToolkitX"
+when = "editorFocus"
+
+[[contributes.menus]]
+menu = "tools"
+command = "show-routes"
+
+[[contributes.menus]]
+menu = "tools"
+command = "find-route"
+
+[[contributes.keymaps]]
+command = "find-route"
+key = "Ctrl+Backslash"
+mac = "Meta+Alt+R"
+
+[[contributes.menus]]
+menu = "editor.context"
+command = "copy-url"
+when = "editorLang == java || editorLang == kotlin"
+
+[[contributes.menus]]
+menu = "editor.context"
+command = "copy-path"
+when = "editorLang == java || editorLang == kotlin"
+
+[[contributes.menus]]
+menu = "editor.context"
+command = "copy-query"
+when = "editorLang == java || editorLang == kotlin"
+
+[[contributes.menus]]
+menu = "editor.context"
+command = "copy-query-fields"
+when = "editorLang == java || editorLang == kotlin"
+
+[[contributes.menus]]
+menu = "editor.context"
+command = "copy-body"
+when = "editorLang == java || editorLang == kotlin"
+
+[[contributes.menus]]
+menu = "editor.context"
+command = "copy-request"
+when = "editorLang == java || editorLang == kotlin"
+
+[[contributes.menus]]
+menu = "editor.context"
+command = "class-to-json"
+when = "editorLang == java || editorLang == kotlin"
+
+[[contributes.menus]]
+menu = "editor.context"
+command = "class-to-compact-json"
+when = "editorLang == java || editorLang == kotlin"
+
+[[contributes.menus]]
+menu = "editor.context"
+command = "format-json"
+when = "editorLang == json"
+
+[[contributes.menus]]
+menu = "viewItem.context"
+view = "routes"
+command = "copy-url"
+when = "viewItemKind == route"
+
+[[contributes.menus]]
+menu = "viewItem.context"
+view = "routes"
+command = "copy-path"
+when = "viewItemKind == route"
+
+[[contributes.menus]]
+menu = "viewItem.context"
+view = "routes"
+command = "copy-query"
+when = "viewItemKind == route"
+
+[[contributes.menus]]
+menu = "viewItem.context"
+view = "routes"
+command = "copy-query-fields"
+when = "viewItemKind == route"
+
+[[contributes.menus]]
+menu = "viewItem.context"
+view = "routes"
+command = "copy-body"
+when = "viewItemKind == route"
+
+[[contributes.menus]]
+menu = "viewItem.context"
+view = "routes"
+command = "copy-request"
+when = "viewItemKind == route"
